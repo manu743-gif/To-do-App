@@ -1,0 +1,16 @@
+{
+  "name": "taskmaster-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Express REST API for the TaskMaster application",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-slate-800 antialiased font-sans transition-colors duration-300 min-h-screen flex flex-col;
+    /* Subtle background gradient */
+    background-image: radial-gradient(circle at top right, #e0e7ff 0%, #f8fafc 40%);
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/80 backdrop-blur-xl border border-white/50 shadow-2xl rounded-3xl;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-slate-300 rounded-full;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-400;
+  }
+}
+
+/* Custom checkbox animation */
+.todo-checkbox {
+  @apply w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center transition-all duration-200 cursor-pointer;
+}
+
+.todo-checkbox.checked {
+  @apply bg-accent border-accent;
+}
